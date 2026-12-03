@@ -1,2 +1,6 @@
 # BELAJAR BAHASA PEMROGRAMAN C/C++
-***Repository ini adalah record belajar bahasa pemrograman **C/C++** saya*** 
+***Repository ini adalah record belajar bahasa pemrograman C/C++ saya***\
+**Nama      :** Deden Suryana\
+**Kelas     :** 15.1A.07\
+**Kampus    :** Universitas Bina Sarana Informatika\
+>"Ini pengalaman belajar paling menyenangkan" menurut saya.
