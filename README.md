@@ -2,9 +2,13 @@
 
 ![Belajar C++](https://img.shields.io/badge/C%2B%2B-20-blue.svg)
 
-Bahasa pemrograman yang serbaguna yang memiliki kinerja tinggi yang dikembangkan oleh ``Bjorne Stroustop`` di ``Bell Labs``
+<div style="text-align: justify;">
+
+Bahasa pemrograman yang serbaguna yang memiliki kinerja tinggi yang dikembangkan oleh **Bjorne Stroustop** di **Bell Labs**
 pada awal 1980-an sebagai perluasan dari bahasa C. Bahasa ini dikompilasi langsung ke bahasa mesin sehingga menjadi sangat ringan
 dan sering digunakan untuk membuat sistem operasi, game, robotika, dan lain-lain.
+
+</div>
 
 ## Berikut Tahapan Materi
 
