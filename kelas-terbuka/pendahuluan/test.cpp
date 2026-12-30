@@ -7,6 +7,6 @@ comment
 */
 
 int main(){
-    std::cout << "Hello World" << std::endl;
+    std::cout << "Hello" << " Deden" << std::endl;
     return 0;
 }
